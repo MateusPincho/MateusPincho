@@ -38,15 +38,13 @@
 </div>
 <div> -->
 <h2>About me</h2>
-I am an aspiring electrical engineer with a strong passion for technology and innovation. Currently pursuing my Bachelor's degree in Electrical Engineering since 2021, I am continuously seeking to expand my knowledge and skills in the field.
+I'm an electrical engineer specializing in control, automation and robotics. I graduated from the Federal University of Campina Grande (UFCG) in 2026, and I'm now doing a master's in Electrical Engineering there. I focus on autonomous robot navigation, semantic scene understanding and running AI on edge hardware.
 
-Over the past two years, I have been involved in research at the eRobotics Lab at the Federal University of Campina Grande. My focus lies in computer vision, robotics, and simulation. During this time, I have gained practical experience in applying computer vision concepts and machine learning techniques to mobile robotics projects.
+I have experience on developing autonomous mobile robot for logistics inside residential condominiums. My work covers the robot's full software stack: ROS 2 Jazzy and Nav2 navigation, a ros2_control hardware interface for the motor drivers, EKF-based fusion of wheel odometry, IMU and GPS, and Docker deployment on NVIDIA Jetson. 
 
-My areas of expertise include electronics, robotics, computer vision, mobile robotics, and machine learning. I am proficient in various tools essential to these fields, such as Python, C++, Matlab, ROS, Git and Github, as well as Embedded Linux.
-
-I constantly seek challenges and opportunities to apply my knowledge and skills, aiming to contribute to technological advancements and societal enhancement. I am a dedicated professional with strong problem-solving abilities, teamwork skills, and effective communication.
-
-If you are interested in collaborating on projects related to electrical engineering, robotics, or computer vision, I am open to new opportunities and partnerships. Let's connect and explore potential synergies!
+**Core tools**: Python, C++, ROS 2, Nav2, Gazebo, ros2_control, Docker, Linux, embedded Linux and NVIDIA Jetson, OpenCV, PyTorch, MATLAB, Git.
+ 
+I'm always happy to talk about mobile robotics, autonomous navigation, perception or bringing robots from the lab into real products. Feel free to reach out!
 <!---
 ## ⚙️ &nbsp;GitHub Analytics
 
